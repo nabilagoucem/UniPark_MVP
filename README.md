@@ -18,7 +18,7 @@ processing, and user interface design.
 [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed and running
 
 ### First time setup
-cd ~/Downloads/UNIPARKVSCODE/UNIPARKVSCODE/UniPark_Project/unipark_final
+cd ~/Downloads/UNIPARKVSCODE/UniPark_Project/unipark_final
 docker compose up --build
 
 
